@@ -1,0 +1,814 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>妖孽也成双_东奔西顾_都市悬疑双人故事</title>
+<meta name="description" content="妖孽也成双，东奔西顾：双人搭档都市悬疑故事官网，含人物设定、篇章脉络、幕后手记、读者评论与追更指南。">
+<meta name="keywords" content="妖孽也成双,东奔西顾,都市悬疑,双人搭档,故事连载">
+<meta name="author" content="东奔西顾">
+<meta property="og:title" content="妖孽也成双_东奔西顾_都市悬疑双人故事">
+<meta property="og:description" content="双人搭档都市悬疑故事《妖孽也成双》，东奔西顾笔下的一城迷案与零碎日常。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1d2b3a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "妖孽也成双",
+  "alternateName": "妖孽也成双 东奔西顾",
+  "url": "https://yaoniechengshuang.example.com/",
+  "inLanguage": "zh-CN",
+  "author": {"@type":"Person","name":"东奔西顾"},
+  "about": {"@type":"CreativeWork","name":"妖孽也成双","genre":"都市悬疑","inLanguage":"zh-CN"},
+  "description": "妖孽也成双，东奔西顾：双人搭档都市悬疑故事的官方网站，呈现人物设定、篇章脉络与幕后手记。"
+}
+</script>
+<style>
+:root{
+  --ink:#1d2b3a;
+  --ink-soft:#3c4d5e;
+  --paper:#f4f7fa;
+  --card:#ffffff;
+  --brand:#c85a2b;
+  --brand-deep:#9c3f18;
+  --teal:#2f7d78;
+  --line:#dbe3ea;
+  --muted:#6b7c8c;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(29,43,58,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.8;
+  font-size:clamp(15px,1.05vw + 12px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;border-radius:10px;}
+a{color:inherit;text-decoration:none;}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px;border-radius:6px;}
+::selection{background:#f7d3c1;color:#5c2208;}
+
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;justify-content:space-between;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.06em;color:var(--ink);
+  display:flex;align-items:center;gap:.5rem;flex-shrink:0;
+}
+.logo::before{
+  content:"";width:12px;height:12px;border-radius:3px;
+  background:linear-gradient(135deg,var(--brand),var(--teal));
+}
+.nav-toggle{
+  display:none;background:var(--ink);color:#fff;border:0;border-radius:9px;
+  padding:.5rem .85rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;display:flex;gap:.15rem;margin:0;padding:0;
+}
+.main-nav a{
+  padding:.5rem .8rem;border-radius:8px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#eef2f6;color:var(--brand-deep);}
+.main-nav a.active{color:#fff;background:var(--ink);}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#1d2b3a 0%,#2b3f52 55%,#304e52 100%);
+  color:#f3f7fa;
+  padding:clamp(3rem,7vw,6rem) 1.2rem clamp(2.5rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-20%;
+  width:52vw;height:52vw;max-width:640px;max-height:640px;border-radius:50%;
+  background:radial-gradient(circle,rgba(200,90,43,.35),transparent 65%);
+  pointer-events:none;
+}
+.hero-inner{max-width:1180px;margin:0 auto;position:relative;z-index:2;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;}
+.hero-eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.2em;
+  padding:.28rem .75rem;border:1px solid rgba(255,255,255,.35);border-radius:99px;
+  color:#ffd9c2;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(2.1rem,5vw,3.6rem);line-height:1.18;margin:0 0 1rem;
+  letter-spacing:.02em;
+}
+.hero h1 em{font-style:normal;color:#ffb08a;}
+.hero-lead{color:#c9d6e0;font-size:1.02rem;max-width:36em;margin:0 0 1.6rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.7rem 1.35rem;border-radius:99px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(200,90,43,.35);}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.35);}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px);}
+.hero-figure img{
+  border-radius:18px;box-shadow:0 24px 50px rgba(0,0,0,.35);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-stats{
+  max-width:1180px;margin:2.6rem auto 0;position:relative;z-index:2;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+}
+.stat{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);
+  border-radius:var(--radius);padding:1rem .9rem;text-align:center;
+}
+.stat b{display:block;font-size:1.5rem;color:#ffb08a;letter-spacing:.02em;}
+.stat span{font-size:.82rem;color:#bcccd8;}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,5vw,4.5rem) 1.2rem;}
+.wrap{max-width:1180px;margin:0 auto;}
+.eyebrow{
+  font-size:.78rem;letter-spacing:.22em;color:var(--teal);font-weight:700;
+  text-transform:uppercase;margin:0 0 .5rem;
+}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem);margin:0 0 .7rem;line-height:1.3;}
+h3{font-size:1.12rem;margin:0 0 .5rem;}
+.section-lead{color:var(--muted);max-width:56em;margin:0 0 2rem;}
+
+/* 人物卡片 */
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 18px 34px rgba(29,43,58,.16);}
+.card img{aspect-ratio:16/10;object-fit:cover;margin-bottom:1rem;}
+.tag{
+  display:inline-block;font-size:.74rem;padding:.12rem .6rem;border-radius:99px;
+  background:#eef4f3;color:var(--teal);margin-bottom:.6rem;
+}
+.card p{color:var(--ink-soft);font-size:.94rem;margin:.3rem 0 .9rem;}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.7rem;}
+.like-btn{
+  background:#fff;border:1px solid var(--line);border-radius:99px;
+  padding:.3rem .8rem;font-size:.85rem;color:var(--ink-soft);cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.like-btn[aria-pressed="true"]{background:#fdece2;border-color:#e2a682;color:var(--brand-deep);font-weight:700;}
+.fav-btn{background:none;border:0;font-size:.85rem;color:var(--muted);cursor:pointer;padding:.3rem .4rem;}
+.fav-btn[aria-pressed="true"]{color:var(--brand);font-weight:700;}
+
+/* 篇章时间线 */
+.entries{display:grid;gap:1.1rem;}
+.entry{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--teal);
+  border-radius:12px;padding:1.1rem 1.3rem;
+  display:grid;grid-template-columns:96px 1fr auto;gap:1.1rem;align-items:center;
+  transition:border-color .2s,transform .2s;
+}
+.entry:hover{border-left-color:var(--brand);transform:translateX(4px);}
+.entry .num{font-size:1.05rem;font-weight:800;color:var(--teal);}
+.entry p{margin:.15rem 0 0;color:var(--ink-soft);font-size:.92rem;}
+.chip{
+  font-size:.74rem;padding:.15rem .6rem;border-radius:99px;background:#f1f5f8;color:var(--muted);
+  white-space:nowrap;
+}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center;}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;max-width:340px;padding:.6rem .9rem;border-radius:99px;
+  border:1px solid var(--line);font-size:.92rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]:focus{border-color:var(--teal);outline:none;box-shadow:0 0 0 3px rgba(47,125,120,.15);}
+.fchip{
+  padding:.35rem .9rem;border-radius:99px;border:1px solid var(--line);background:#fff;
+  font-size:.85rem;color:var(--ink-soft);cursor:pointer;transition:all .2s;
+}
+.fchip:hover{border-color:var(--teal);color:var(--teal);}
+.fchip[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff;}
+.empty-tip{color:var(--muted);font-size:.92rem;padding:.6rem 0;}
+
+/* 手记 + 引语 */
+.quote-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start;}
+.quote-block{
+  background:#fff;border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line);
+  box-shadow:var(--shadow);
+}
+.quote-block blockquote{
+  margin:0 0 1rem;padding-left:1rem;border-left:3px solid var(--brand);
+  font-size:1.05rem;color:var(--ink);
+}
+.prose p{color:var(--ink-soft);margin:0 0 1rem;font-size:.96rem;}
+.info-list{list-style:none;padding:0;margin:0;display:grid;gap:.7rem;}
+.info-list li{display:flex;gap:.7rem;font-size:.92rem;color:var(--ink-soft);}
+.info-list li::before{content:"◆";color:var(--brand);font-size:.7rem;line-height:1.9;}
+
+/* FAQ */
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.95rem 1.15rem;
+  margin-bottom:.75rem;transition:border-color .2s;
+}
+details[open]{border-color:var(--teal);}
+summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem;}
+summary::-webkit-details-marker{display:none;}
+summary::after{content:"＋";color:var(--teal);font-weight:700;}
+details[open] summary::after{content:"－";}
+details p{color:var(--ink-soft);font-size:.93rem;margin:.7rem 0 0;}
+
+/* 评论 */
+.comment-list{display:grid;gap:1rem;margin-bottom:1.4rem;}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.15rem;
+}
+.comment-head{display:flex;justify-content:space-between;gap:.8rem;font-size:.85rem;color:var(--muted);}
+.comment-body{margin:.4rem 0 0;font-size:.93rem;color:var(--ink-soft);}
+.reply-btn{background:none;border:0;color:var(--teal);font-size:.85rem;cursor:pointer;padding:0;}
+.reply-btn:hover{text-decoration:underline;}
+.reply-box{display:none;margin-top:.7rem;}
+.reply-box.open{display:block;}
+.reply-box textarea{
+  width:100%;min-height:76px;border:1px solid var(--line);border-radius:10px;
+  padding:.6rem .8rem;font:inherit;font-size:.9rem;resize:vertical;color:var(--ink);
+}
+.reply-box button{
+  margin-top:.5rem;background:var(--ink);color:#fff;border:0;border-radius:99px;
+  padding:.4rem 1.1rem;font-size:.85rem;cursor:pointer;
+}
+.reply-box button:hover{background:var(--brand-deep);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.3rem;border-radius:99px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 页脚 */
+.site-footer{background:var(--ink);color:#bcccd8;padding:2.6rem 1.2rem 1.4rem;}
+.footer-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.88rem;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a:hover{color:#ffb08a;}
+.footer-bottom{
+  max-width:1180px;margin:1.6rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.14);
+  font-size:.8rem;color:#8194a3;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 22px rgba(200,90,43,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-figure{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .quote-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1.2rem 1rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.15rem;}
+  .main-nav a{display:block;padding:.65rem .6rem;}
+  .hero-stats{grid-template-columns:repeat(2,1fr);}
+  .grid-3{grid-template-columns:1fr;}
+  .entry{grid-template-columns:1fr;gap:.5rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero{padding-top:2.2rem;}
+}
+@media (max-width:480px){
+  .hero-stats{grid-template-columns:1fr 1fr;}
+  .btn{width:100%;justify-content:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top">妖孽也成双</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#characters" class="active">双人设定</a></li>
+        <li><a href="#chapters">篇章脉络</a></li>
+        <li><a href="#notes">幕后手记</a></li>
+        <li><a href="#faq">追更问答</a></li>
+        <li><a href="#comments">读者回声</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-eyebrow">东奔西顾 · 都市悬疑双人故事</span>
+        <h1 id="heroTitle">妖孽也成双：<em>一城灯火里的双人搭档</em></h1>
+        <p class="hero-lead">
+          东奔西顾把两个不合规矩的探案者放到同一条街上：一个靠直觉，一个靠账本。
+          《妖孽也成双》讲的是他们如何从互相嫌弃，走到把后背交给对方，也讲这一座城如何在夜色里慢慢露出真相。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查看篇章脉络</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1000&q=70"
+             alt="夜色中的城市街道与灯火，对应《妖孽也成双》的都市悬疑场景" loading="eager" width="1000" height="750">
+      </figure>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><b>12</b><span>个篇章节点</span></div>
+      <div class="stat"><b>2</b><span>位核心搭档</span></div>
+      <div class="stat"><b>27</b><span>处伏笔回收</span></div>
+      <div class="stat"><b>2026</b><span>持续连载中</span></div>
+    </div>
+  </section>
+
+  <!-- 双人设定 -->
+  <section id="characters" class="alt-bg" aria-labelledby="charTitle">
+    <div class="wrap">
+      <p class="eyebrow">Character Duo</p>
+      <h2 id="charTitle">妖孽也成双：两位主角的底色与张力</h2>
+      <p class="section-lead">
+        《妖孽也成双》里没有完美的人。东奔西顾给两位主角都留了毛边：一个有天赋却有脾气，一个守规矩却不安分。
+        他们凑成一对，是这故事最经得住看的地方。卡片支持点赞与收藏，状态会即时保留在本次浏览中。
+      </p>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=70"
+               alt="侧脸微垂的女性人物特写，象征《妖孽也成双》中直觉型探案者沈栖" loading="lazy" width="700" height="437">
+          <span class="tag">直觉型 · 现场派</span>
+          <h3>沈栖：把耳朵贴在地上的那一个</h3>
+          <p>她不看报表，先看人。沈栖判断案子靠的是细节里的不合拍：一句多余的话、一次多余的停顿。她的短板是情绪太早进场，长处是从不退让。在东奔西顾的写法里，她负责把水搅浑，也负责第一个跳下去。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-like aria-pressed="false">👍 赞 <span data-count>128</span></button>
+            <button class="fav-btn" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=700&q=70"
+               alt="夜间灯下的男性人物肖像，象征《妖孽也成双》中账本型搭档顾随之" loading="lazy" width="700" height="437">
+          <span class="tag">账本型 · 推演派</span>
+          <h3>顾随之：把每一笔都对上的那一个</h3>
+          <p>顾随之在旧城区做档案整理，习惯用时间线锁死可能性。他不爱说话，但说出口就少有人能反驳。他对沈栖的评价是“太吵”，沈栖对他的评价是“太慢”，可案子里只要两人同时在场，节奏反而最准。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-like aria-pressed="false">👍 赞 <span data-count>96</span></button>
+            <button class="fav-btn" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70"
+               alt="摊开的旧档案与纸张，象征《妖孽也成双》中贯穿全篇的线索簿" loading="lazy" width="700" height="437">
+          <span class="tag">共同线索 · 旧城档案室</span>
+          <h3>那一本被翻烂的线索簿</h3>
+          <p>两人争了很久要不要把直觉写进档案。最后妥协的结果是一本边缘写满批注的线索簿：蓝笔是顾随之的时间线，红笔是沈栖的直觉判断。整部《妖孽也成双》的转折，几乎都从这两色笔迹的互相打架开始。</p>
+          <div class="card-foot">
+            <button class="like-btn" type="button" data-like aria-pressed="false">👍 赞 <span data-count>74</span></button>
+            <button class="fav-btn" type="button" data-fav aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 篇章脉络 -->
+  <section id="chapters" aria-labelledby="chapTitle">
+    <div class="wrap">
+      <p class="eyebrow">Chapter Path</p>
+      <h2 id="chapTitle">东奔西顾《妖孽也成双》的篇章脉络</h2>
+      <p class="section-lead">
+        全篇按"旧案—错位—合流—归还"四段推进。下面是主要节点概览，可用关键词检索或按阶段筛选，
+        方便第一次接触《妖孽也成双》的读者快速找到入口。
+      </p>
+
+      <div class="filter-bar">
+        <input type="search" id="chapterSearch" placeholder="搜索篇章关键词，如 旧城、档案、雨夜…" aria-label="搜索篇章">
+        <button class="fchip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="fchip" type="button" data-filter="旧案" aria-pressed="false">旧案</button>
+        <button class="fchip" type="button" data-filter="错位" aria-pressed="false">错位</button>
+        <button class="fchip" type="button" data-filter="合流" aria-pressed="false">合流</button>
+        <button class="fchip" type="button" data-filter="归还" aria-pressed="false">归还</button>
+      </div>
+
+      <div class="entries" id="entryList">
+        <article class="entry" data-stage="旧案" data-text="旧城拆迁 档案室 第一桩 消失 账本">
+          <span class="num">01</span>
+          <div>
+            <h3>旧城拆迁前的一夜</h3>
+            <p>拆迁队进场前，档案室的第三排架子少了一册册子。顾随之发现页码断点，沈栖发现断点旁有人抽过烟。两人第一次因为同一件小事站在同一间屋子里。</p>
+          </div>
+          <span class="chip">旧案 · 开篇</span>
+        </article>
+
+        <article class="entry" data-stage="旧案" data-text="雨夜 门牌 错号 旧街 时间线">
+          <span class="num">02</span>
+          <div>
+            <h3>雨夜门牌错号</h3>
+            <p>整条街的门牌被重新编过，唯独六号没动。顾随之把时间线推到三年前，沈栖则在雨里站到凌晨，确认了一件事：有人一直按时回来，只是回来的不是同一个人。</p>
+          </div>
+          <span class="chip">旧案 · 关键</span>
+        </article>
+
+        <article class="entry" data-stage="错位" data-text="证词 交叉 矛盾 时间差 记录">
+          <span class="num">03</span>
+          <div>
+            <h3>两份对不上的证词</h3>
+            <p>同一晚，两个目击者的描述在那十分钟里互相排斥。这是《妖孽也成双》第一次把两条线并在一页上：一条是账本，一条是记忆，谁都说不清哪条更接近真相。</p>
+          </div>
+          <span class="chip">错位 · 转折</span>
+        </article>
+
+        <article class="entry" data-stage="错位" data-text="废弃 仓库 信封 笔迹 红蓝批注">
+          <span class="num">04</span>
+          <div>
+            <h3>废弃仓里的一叠信封</h3>
+            <p>沈栖凭直觉绕到了仓库背面，顾随之则从租约编号找到了门。信封上两种笔迹，一个写日期，一个写名字，中间隔着十年。东奔西顾此处没有解释，只让两人各自沉默了很久。</p>
+          </div>
+          <span class="chip">错位 · 悬念</span>
+        </article>
+
+        <article class="entry" data-stage="合流" data-text="配合 分工 现场 时间窗 协同">
+          <span class="num">05</span>
+          <div>
+            <h3>第一次真正的分工</h3>
+            <p>两人不再各自跑案子：顾随之守住时间窗，沈栖守住现场情绪。这一章之后，《妖孽也成双》的叙事重心从"谁对"转向"怎么办"，节奏明显收紧。</p>
+          </div>
+          <span class="chip">合流 · 升温</span>
+        </article>
+
+        <article class="entry" data-stage="合流" data-text="对岸 旧照片 模糊 人群 身份">
+          <span class="num">06</span>
+          <div>
+            <h3>对岸人群里的旧照片</h3>
+            <p>照片上多出一个人，位置恰好是两人都曾站过的角落。顾随之盯着像素看了一下午，沈栖把它放大贴在墙上。答案没有立刻出现，但读者开始明白这一城的旧事并未结束。</p>
+          </div>
+          <span class="chip">合流 · 聚焦</span>
+        </article>
+
+        <article class="entry" data-stage="归还" data-text="还档 告白 夜班 灯 结尾">
+          <span class="num">07</span>
+          <div>
+            <h3>把档案还回去</h3>
+            <p>旧案落定，留下的事却比案子多。沈栖把那本线索簿交回档案室，顾随之在末页加了一行字。东奔西顾把这个结尾写得很轻，像下班时随手关了灯。</p>
+          </div>
+          <span class="chip">归还 · 收束</span>
+        </article>
+
+        <article class="entry" data-stage="归还" data-text="续写 一年后 街灯 新案 日常">
+          <span class="num">08</span>
+          <div>
+            <h3>一年后，街灯还亮着</h3>
+            <p>最后一章只交代日常生活：谁先到办公室，谁记得关窗。《妖孽也成双》不打算靠大场面结束，它只证明一件事——两个人一起走的路，比一个人的长。</p>
+          </div>
+          <span class="chip">归还 · 番外</span>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip" hidden>没有匹配到相关篇章，换个关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- 幕后手记 -->
+  <section id="notes" class="alt-bg" aria-labelledby="noteTitle">
+    <div class="wrap">
+      <p class="eyebrow">Behind the Draft</p>
+      <h2 id="noteTitle">东奔西顾的幕后手记与创作现场</h2>
+      <p class="section-lead">
+        一个双人故事能不能立住，取决于两人能否在同一个句子里互相拆台。以下内容记录《妖孽也成双》的写作现场与基础信息。
+      </p>
+      <div class="quote-grid">
+        <div class="quote-block">
+          <span class="tag">手记摘录</span>
+          <blockquote>“我不急着让两个人合拍。他们先要吵得很真，后面并肩才不算便宜。”</blockquote>
+          <blockquote>“城市的线索不会写在卷宗里，它写在人们愿不愿意多看一眼的地方。”</blockquote>
+          <p style="color:var(--muted);font-size:.88rem;margin:0;">
+            两段摘录来自东奔西顾的手写笔记，分别对应篇章 03 与篇章 05 的修订阶段。
+          </p>
+        </div>
+        <div class="quote-block prose">
+          <h3>这个故事的骨架</h3>
+          <p>《妖孽也成双》从一个小切口开始：一条街的门牌被重新编过。切口小，牵出来的线却长——它连着旧城的宿舍楼、连着档案室的借阅记录，也连着两个性格完全相反的人。</p>
+          <p>东奔西顾的处理方式是让推理服务人物关系，而不是让关系服务推理。每一次线索推进，都要在两个人之间制造一次新的分歧或者新的信任，这样的写法让《妖孽也成双》的观感更像一个不断被协商的过程。</p>
+          <p>语言上刻意压低修饰密度，留出空白。句子短，动作准，情绪藏在物件里：一本册子、一叠信封、一张旧照片。读者可以自己决定相信谁，也可以选择先相信那条还没走完的路。</p>
+          <ul class="info-list">
+            <li>故事类型：都市悬疑 / 双人搭档 / 连载</li>
+            <li>核心母题：旧事如何被重新讲述</li>
+            <li>叙事视角：双线交替，第三人称限制视角</li>
+            <li>更新节奏：按周更新，每章约两千五百字</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <p class="eyebrow">Questions</p>
+      <h2 id="faqTitle">追更《妖孽也成双》常见问题</h2>
+      <p class="section-lead">以下问答覆盖阅读顺序、人物称呼与连载节奏等常见疑问，点击即可展开。</p>
+
+      <details open>
+        <summary>《妖孽也成双》和东奔西顾的其他作品有关联吗？</summary>
+        <p>没有直接的情节关联，但写作手法上延续了对旧城区生活细节的关注。新读者可以从篇章 01 直接进入，不必先读其他作品；如果对城市空间有兴趣，可以把两段手记对照着看，会更清楚作者为什么执着于门牌与档案。</p>
+      </details>
+      <details>
+        <summary>两位主角的名字可以互换记吗？</summary>
+        <p>不建议。沈栖是先判断再验证的那一位，顾随之是先验证再开口的那一位。《妖孽也成双》很多桥段的笑点，都建立在两人顺序颠倒是会出乱子的前提上。记住“先动脚”与“先翻页”，就不容易混。</p>
+      </details>
+      <details>
+        <summary>篇章之间的过渡需要按顺序读吗？</summary>
+        <p>建议按顺序。虽然每一章都有相对独立的事件，但伏笔回收集中在篇章 05 与 07，跳读会损失掉前面提到的一些小物件所承担的作用。若时间有限，可先读篇章 01、03、05、07 四个节点。</p>
+      </details>
+      <details>
+        <summary>东奔西顾会回应读者的推测吗？</summary>
+        <p>作者一般不在正文外解释谜底，但会在读者回声区挑选讨论度较高的推测，用一句不带答案的话回应。这种方式让《妖孽也成双》的讨论氛围更偏向于猜与补，而不是听完答案收工。</p>
+      </details>
+      <details>
+        <summary>故事里出现的地点都是真实存在的吗？</summary>
+        <p>地名经过虚构处理，街区形态、旧楼结构与档案管理流程取自常见城市经验。阅读时可以把重点放在两人的行动逻辑上，这也是东奔西顾反复强调的创作方向。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- 读者回声 -->
+  <section id="comments" class="alt-bg" aria-labelledby="cmtTitle">
+    <div class="wrap">
+      <p class="eyebrow">Reader Echo</p>
+      <h2 id="cmtTitle">读者回声：关于《妖孽也成双》的现场讨论</h2>
+      <p class="section-lead">这里收录了一些阅读反馈，点击“回复”可以展开输入框，参与话题讨论。</p>
+
+      <div class="comment-list" id="commentList">
+        <article class="comment">
+          <div class="comment-head">
+            <b>山岚来信</b><span>2026-11-24</span>
+          </div>
+          <p class="comment-body">东奔西顾在篇章 03 里处理两份证词的方式很克制，没有让任何一方显得愚蠢。看完反而更担心两个人后面要怎么配合。</p>
+          <button class="reply-btn" type="button">回复</button>
+          <div class="reply-box">
+            <textarea placeholder="写下你对这一段的想法…" aria-label="回复内容"></textarea>
+            <button type="button" data-submit>提交回复</button>
+          </div>
+        </article>
+
+        <article class="comment">
+          <div class="comment-head">
+            <b>七号档案员</b><span>2026-11-29</span>
+          </div>
+          <p class="comment-body">红笔和蓝笔的设置太妙了。《妖孽也成双》里那本线索簿其实比任何对话都能说明两人的关系：他们没法在一起做同一件事，但可以在同一页纸上。</p>
+          <button class="reply-btn" type="button">回复</button>
+          <div class="reply-box">
+            <textarea placeholder="写下你对这一段的看法…" aria-label="回复内容"></textarea>
+            <button type="button" data-submit>提交回复</button>
+          </div>
+        </article>
+
+        <article class="comment">
+          <div class="comment-head">
+            <b>晚班街道</b><span>2026-12-01</span>
+          </div>
+          <p class="comment-body">最打动我的是结尾把档案还回去那一段。案子结束了，可两个人各自还留了一点东西在旧楼里。东奔西顾写得很轻，读着很沉。</p>
+          <button class="reply-btn" type="button">回复</button>
+          <div class="reply-box">
+            <textarea placeholder="写下你对结尾的想法…" aria-label="回复内容"></textarea>
+            <button type="button" data-submit>提交回复</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h4>妖孽也成双</h4>
+      <p>东奔西顾著。都市悬疑双人搭档故事官方页面，呈现人物设定、篇章脉络、幕后手记与读者回声。</p>
+      <p>一城灯火，两个不合规矩的人，一本翻烂了的线索簿。</p>
+    </div>
+    <div>
+      <h4>站内导航</h4>
+      <ul>
+        <li><a href="#characters">双人设定</a></li>
+        <li><a href="#chapters">篇章脉络</a></li>
+        <li><a href="#notes">幕后手记</a></li>
+        <li><a href="#faq">追更问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>阅读提示</h4>
+      <ul>
+        <li>建议按篇章顺序阅读</li>
+        <li>关键词：妖孽也成双</li>
+        <li>作者：东奔西顾</li>
+        <li>更新：2026 年持续连载</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 妖孽也成双 · 东奔西顾</span>
+    <span>本页内容用于故事介绍与阅读指引</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制，可分享给同读者'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 点赞
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('[data-count]');
+      var n = parseInt(countEl.textContent, 10);
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        countEl.textContent = n - 1;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        countEl.textContent = n + 1;
+        showToast('已为这一角色点赞');
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏，方便回看');
+      }
+    });
+  });
+
+  // 篇章搜索与筛选
+  var searchInput = document.getElementById('chapterSearch');
+  var entries = Array.prototype.slice.call(document.querySelectorAll('#entryList .entry'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.fchip'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeStage = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    entries.forEach(function(el){
+      var stage = el.getAttribute('data-stage');
+      var text = (el.getAttribute('data-text') + ' ' + el.textContent).toLowerCase();
+      var stageOk = (activeStage === 'all') || (stage === activeStage);
+      var kwOk = (!kw) || text.indexOf(kw) !== -1;
+      if(stageOk && kwOk){
+        el.style.display = '';
+        shown++;
+      } else {
+        el.style.display = 'none';
+      }
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeStage = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter();
+    });
+  });
+
+  // 评论展开回复
+  document.querySelectorAll('.reply-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = btn.parentElement.querySelector('.reply-box');
+      if(!box) return;
+      box.classList.toggle('open');
+      if(box.classList.contains('open')){
+        var ta = box.querySelector('textarea');
+        if(ta) ta.focus();
+      }
+    });
+  });
+  document.querySelectorAll('[data-submit]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = btn.closest('.reply-box');
+      var ta = box.querySelector('textarea');
+      var val = ta.value.trim();
+      if(!val){
+        showToast('请先写下回复内容');
+        return;
+      }
+      ta.value = '';
+      box.classList.remove('open');
+      showToast('回复已提交，感谢你的讨论');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(list){
+      list.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = entry.target.getAttribute('id');
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
