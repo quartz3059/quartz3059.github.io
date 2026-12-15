@@ -1,0 +1,991 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>uu之家稀缺_稀缺资源整合平台_值得收藏的稀缺好物</title>
+<meta name="description" content="uu之家稀缺是一家专注稀缺好物整合的品牌平台，为收藏者与品质用户提供稀缺资源甄选、行业信息与收藏指南。">
+<meta name="keywords" content="uu之家稀缺,稀缺资源,稀缺好物,稀缺收藏">
+<meta name="author" content="uu之家稀缺">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.uu-zhijia.com/">
+<meta property="og:title" content="uu之家稀缺_稀缺资源整合平台_值得收藏的稀缺好物">
+<meta property="og:description" content="uu之家稀缺专注稀缺好物整合与甄选，提供稀缺资源信息、收藏指南与行业观察。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "uu之家稀缺",
+  "alternateName": "uu之家",
+  "url": "https://www.uu-zhijia.com/",
+  "logo": "https://www.uu-zhijia.com/logo.png",
+  "description": "uu之家稀缺是专注稀缺好物整合与甄选的品牌平台，覆盖稀缺资源信息、收藏指南与行业观察。",
+  "foundingDate": "2019",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN"
+  },
+  "sameAs": []
+}
+</script>
+<style>
+:root{
+  --brand:#1d3a6e;
+  --brand-2:#2f6fd0;
+  --brand-3:#7aa7f0;
+  --accent:#e0a83a;
+  --ink:#1b2230;
+  --ink-2:#4a5566;
+  --ink-3:#7b8698;
+  --line:#dde3ee;
+  --bg:#f4f7fc;
+  --bg-2:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(29,58,110,.10);
+  --shadow-2:0 14px 40px rgba(29,58,110,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px;}
+::selection{background:var(--brand-3);color:#fff;}
+h1,h2,h3,h4{line-height:1.35;color:var(--brand);margin:0 0 .6em;}
+h2{font-size:clamp(1.35rem,2.6vw,2rem);}
+h3{font-size:clamp(1.05rem,1.9vw,1.3rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* 顶部信息条 */
+.topbar{
+  background:var(--brand);
+  color:#dbe6f8;
+  font-size:.82rem;
+  padding:.45rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center;}
+.topbar a{color:#fff;text-decoration:none;}
+.topbar .tag{background:rgba(255,255,255,.14);padding:.1rem .55rem;border-radius:1rem;}
+
+/* 头部 */
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.head-row{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;flex-wrap:wrap;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;color:var(--brand);letter-spacing:.5px;}
+.logo .mark{
+  width:38px;height:38px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));
+  color:#fff;font-size:1rem;font-weight:800;box-shadow:0 4px 14px rgba(47,111,208,.35);
+}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:8px;color:var(--ink-2);font-size:.95rem;text-decoration:none;
+  transition:background .2s ease,color .2s ease;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:#eaf1fd;color:var(--brand);text-decoration:none;}
+nav.main-nav a.active{background:var(--brand);color:#fff;}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:9px;
+  padding:.55rem .9rem;font-size:.95rem;cursor:pointer;
+}
+.head-tools{display:flex;gap:.6rem;align-items:center;}
+
+/* 搜索 */
+.search-box{position:relative;display:flex;align-items:center;}
+.search-box input{
+  width:170px;padding:.5rem .8rem;border:1px solid var(--line);border-radius:9px;
+  font-size:.9rem;color:var(--ink);background:#fff;transition:width .25s ease,border-color .2s;
+}
+.search-box input:focus{width:230px;border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,111,208,.18);}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(122,167,240,.42),transparent 60%),
+    linear-gradient(150deg,#0f2347 0%,#1d3a6e 48%,#24549f 100%);
+  color:#e8f0fe;
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(3rem,6vw,4.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.10),transparent);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{
+  color:#fff;font-size:clamp(1.85rem,4.4vw,3rem);margin-bottom:.5em;letter-spacing:.5px;
+}
+.hero h1 span{color:var(--accent);}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#c8d8f2;max-width:56ch;}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:10px;font-weight:600;font-size:.95rem;
+  border:0;cursor:pointer;transition:transform .18s ease,box-shadow .2s ease,background .2s;
+  text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px);}
+.btn-primary{background:var(--accent);color:#20180a;box-shadow:0 8px 22px rgba(224,168,58,.35);}
+.btn-primary:hover{background:#f0b747;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.34);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.9rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff;}
+.hero-stats div span{font-size:.85rem;color:#a9c0e4;}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  border-radius:18px;padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-card figcaption{font-size:.85rem;color:#b9cdef;margin-top:.6rem;}
+
+/* 通用 section */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0;}
+.sec-head{max-width:70ch;margin-bottom:1.6rem;}
+.sec-head .eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand-2);font-weight:700;margin-bottom:.4rem;
+}
+.sec-head p{color:var(--ink-2);}
+.alt{background:var(--bg-2);}
+
+/* 关于 / 特色 cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem;}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-2);border-color:var(--brand-3);}
+.card .ico{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+  background:#eaf1fd;color:var(--brand-2);font-size:1.25rem;margin-bottom:.8rem;
+}
+.card h3{margin-bottom:.4rem;}
+.card p{color:var(--ink-2);font-size:.95rem;margin:0;}
+
+/* 筛选 + 卡片列表 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:2rem;font-size:.88rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.item-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease;
+}
+.item:hover{transform:translateY(-6px);box-shadow:var(--shadow-2);}
+.item img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.item-body{padding:1.05rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.item-body h3{margin:0;font-size:1.05rem;color:var(--brand);}
+.item-body p{margin:0;color:var(--ink-2);font-size:.9rem;}
+.item-meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);}
+.tag{background:#eef4ff;color:var(--brand-2);font-size:.75rem;padding:.15rem .5rem;border-radius:6px;}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:2rem;
+  padding:.25rem .7rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  transition:all .18s ease;white-space:nowrap;
+}
+.like-btn:hover{border-color:var(--brand-2);color:var(--brand-2);}
+.like-btn.liked{background:#fff2d8;border-color:var(--accent);color:#8a6312;font-weight:600;}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-3);padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;}
+
+/* 文章 / 观察 */
+.article-list{display:grid;gap:1.2rem;}
+.article{
+  display:grid;grid-template-columns:220px 1fr;gap:1.2rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease;
+}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow-2);}
+.article img{height:100%;min-height:150px;object-fit:cover;width:100%;}
+.article-body{padding:1.1rem 1.2rem 1.2rem 0;}
+.article-body h3{margin-bottom:.35rem;}
+.article-body p{color:var(--ink-2);font-size:.94rem;margin-bottom:.6rem;}
+.article-foot{display:flex;gap:.7rem;align-items:center;flex-wrap:wrap;font-size:.82rem;color:var(--ink-3);}
+.article-foot .mini{background:#eef4ff;color:var(--brand-2);border-radius:6px;padding:.1rem .5rem;}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 3rem 1rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;position:relative;
+  font-family:inherit;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  color:var(--brand-2);font-size:1.35rem;font-weight:500;transition:transform .2s ease;
+}
+.faq-item.open .faq-q::after{content:"–";}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;}
+.faq-item.open .faq-a{max-height:420px;}
+.faq-a div{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.94rem;}
+
+/* 数据条 */
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+.metric{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;box-shadow:var(--shadow);
+}
+.metric strong{display:block;font-size:clamp(1.5rem,3vw,2rem);color:var(--brand-2);}
+.metric span{font-size:.88rem;color:var(--ink-2);}
+
+/* 投稿弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(15,35,71,.55);display:none;
+  align-items:center;justify-content:center;z-index:200;padding:1rem;
+}
+.modal.open{display:flex;}
+.modal-box{
+  background:#fff;border-radius:16px;width:min(480px,100%);padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);animation:pop .22s ease;
+}
+@keyframes pop{from{transform:translateY(14px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.modal-box h3{margin-bottom:.6rem;}
+.modal-box p{font-size:.92rem;color:var(--ink-2);}
+.modal-box input,.modal-box textarea{
+  width:100%;padding:.65rem .8rem;border:1px solid var(--line);border-radius:9px;
+  font-family:inherit;font-size:.93rem;margin-bottom:.8rem;color:var(--ink);
+}
+.modal-box input:focus,.modal-box textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,111,208,.16);}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;}
+.btn-sm{padding:.55rem 1.1rem;font-size:.9rem;border-radius:9px;border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;}
+.btn-sm:hover{border-color:var(--brand-2);color:var(--brand);}
+.btn-fill{background:var(--brand);color:#fff;border-color:var(--brand);}
+.btn-fill:hover{background:var(--brand-2);color:#fff;}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:300;
+  box-shadow:0 10px 28px rgba(29,58,110,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 订阅 */
+.subscribe{
+  background:linear-gradient(135deg,#1d3a6e,#2f6fd0);color:#e9f1ff;border-radius:18px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{color:#fff;}
+.subscribe p{color:#c5d7f5;margin:0;}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.sub-form input{
+  flex:1 1 180px;padding:.7rem .9rem;border-radius:9px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.93rem;
+}
+.sub-form input::placeholder{color:#bfd2f2;}
+.sub-form input:focus{outline:none;background:rgba(255,255,255,.2);border-color:#fff;}
+
+/* footer */
+footer.site-foot{background:#12213f;color:#a9bcd9;padding:2.6rem 0 1.4rem;}
+footer.site-foot a{color:#cfe0fa;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.foot-grid h4{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 22px rgba(29,58,110,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .2s ease;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-card{max-width:520px;}
+  .grid-3,.item-grid{grid-template-columns:repeat(2,1fr);}
+  .metrics{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .subscribe{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  nav.main-nav{
+    flex-basis:100%;display:none;order:5;
+  }
+  nav.main-nav.open{display:block;}
+  nav.main-nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0;}
+  nav.main-nav a{padding:.6rem .8rem;font-size:1rem;}
+  .nav-toggle{display:block;}
+  .head-tools{order:4;}
+  .search-box input{width:140px;}
+  .search-box input:focus{width:170px;}
+  .grid-2,.grid-3,.item-grid,.metrics{grid-template-columns:1fr;}
+  .article{grid-template-columns:1fr;}
+  .article-body{padding:1rem 1.1rem 1.2rem;}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:1.2rem;}
+  .sec-head{margin-bottom:1.1rem;}
+}
+@media (max-width:480px){
+  .hero-stats{gap:1rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .search-box input{width:120px;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>uu之家稀缺 · 稀缺好物整合与甄选平台</span>
+    <span><span class="tag">今日更新</span> 2026年12月3日 · 新增 6 条稀缺资源观察</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap head-row">
+    <a class="logo" href="#top" aria-label="uu之家稀缺首页">
+      <span class="mark">uu</span>
+      <span>uu之家稀缺</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#why">平台优势</a></li>
+        <li><a href="#collection">稀缺甄选</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#guide">收藏指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+
+    <div class="head-tools">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索稀缺好物…" aria-label="搜索稀缺好物">
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">uu之家稀缺：让每一件<span>稀缺好物</span>都有据可循</h1>
+        <p class="lead">uu之家稀缺以稀缺资源的甄选与整合为核心，长期跟踪限量、停产、工艺复刻与冷门藏品等稀缺品类，为收藏者与品质用户提供可核查的信息、清晰的判断依据与长期陪伴式服务。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collection">浏览稀缺甄选</a>
+          <a class="btn btn-ghost" href="#guide">阅读收藏指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,860+</strong><span>收录稀缺条目</span></div>
+          <div><strong>240+</strong><span>合作甄选渠道</span></div>
+          <div><strong>7 年</strong><span>持续行业跟踪</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=900&q=70" alt="uu之家稀缺甄选台面上陈列的稀缺工艺藏品与限量编号器物" width="900" height="675">
+        <figcaption>uu之家稀缺甄选现场：每一件稀缺藏品都会记录来源、编号与保存状态。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why" class="alt" aria-labelledby="whyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Platform Advantage</span>
+        <h2 id="whyTitle">为什么稀缺资源需要被认真对待</h2>
+        <p>稀缺的价值从来不只是“少”。一件物品之所以值得被收藏，往往因为它承载了工艺、时间与不可复制的稀缺性。uu之家稀缺用标准化流程把这些信息整理清楚，让选择回到理性判断。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◆</div>
+          <h3>稀缺性核验</h3>
+          <p>对限量编号、停产批次、工艺来源逐项核验，记录观察报告。uu之家稀缺坚持不夸大、不臆测，每一条稀缺信息都标注可追溯的资料来源。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">☰</div>
+          <h3>分层信息结构</h3>
+          <p>把稀缺资源拆成工艺、存世量、流通状态、保存条件四个维度，用统一的格式呈现。用户在阅读时能快速横向比较，而不是被单一描述牵着走。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◎</div>
+          <h3>长期陪伴服务</h3>
+          <p>稀缺品的状态会随时间变化。uu之家稀缺为收藏者提供保存建议、交易提醒与年度盘点，帮助一件物品在时间中保持它应有的价值。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>源头渠道直连</h3>
+          <p>与工艺工坊、独立作者、旧物整理者保持长期联系，减少中间环节，让稀缺资源的来源说明更完整，价格构成更透明。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">▣</div>
+          <h3>收藏知识科普</h3>
+          <p>从材质鉴别到保存环境，从编号规则到市场周期，uu之家稀缺用通俗的中文把行业知识讲清楚，降低新手进入稀缺收藏的门槛。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✧</div>
+          <h3>社区交流反馈</h3>
+          <p>收藏者在平台内共享实物照片与保存经验，形成一个互相校对的知识网络。稀缺资源的判断，越多人参与越接近真实。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTION -->
+  <section id="collection" aria-labelledby="colTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Curated Selection</span>
+        <h2 id="colTitle">稀缺甄选清单</h2>
+        <p>以下条目由 uu之家稀缺编辑部按月整理，覆盖工艺器物、限量印刷、冷门工具与编号藏品。可通过标签筛选快速定位感兴趣的稀缺品类，搜索框支持按名称与关键词即时过滤。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="稀缺品类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="craft">工艺器物</button>
+        <button class="chip" data-filter="print">限量印刷</button>
+        <button class="chip" data-filter="tool">冷门工具</button>
+        <button class="chip" data-filter="numbered">编号藏品</button>
+      </div>
+
+      <div class="item-grid" id="itemGrid">
+        <article class="item" data-cat="craft">
+          <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=700&q=70" alt="手工锻造的铜质茶器，表面保留锤纹，属于稀缺工艺器物">
+          <div class="item-body">
+            <h3>锤纹手打铜茶器</h3>
+            <p>单人手工锻打，年产量不足两百件。uu之家稀缺记录了它的锤数、铜料批次与作者印记，属于入门级稀缺工艺器物。</p>
+            <div class="item-meta">
+              <span class="tag">工艺器物</span>
+              <button class="like-btn" data-like aria-pressed="false">♡ 点赞 <span class="num">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="print">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=700&q=70" alt="书桌上摊开的限量编号印刷画册，页面边缘可见编号钢印">
+          <div class="item-body">
+            <h3>限量编号植物图谱</h3>
+            <p>限量 500 册，含手工编号与藏书票。稀缺性来自版次与印量控制，uu之家稀缺补充了每册的纸张与印刷工艺说明。</p>
+            <div class="item-meta">
+              <span class="tag">限量印刷</span>
+              <button class="like-btn" data-like aria-pressed="false">♡ 点赞 <span class="num">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="tool">
+          <img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=700&q=70" alt="老式木工手刨工具平放在工作台上，属于已停产的稀缺工具">
+          <div class="item-body">
+            <h3>停产木工手刨</h3>
+            <p>上世纪末停产批次，刀口与刨身材质仍可复原。uu之家稀缺整理了型号对照表，方便收藏者辨认真伪与年代。</p>
+            <div class="item-meta">
+              <span class="tag">冷门工具</span>
+              <button class="like-btn" data-like aria-pressed="false">♡ 点赞 <span class="num">154</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="numbered">
+          <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=700&q=70" alt="带独立编号的腕表表背特写，编号钢刻清晰可见">
+          <div class="item-body">
+            <h3>独立编号腕表</h3>
+            <p>小批机芯、独立编号、附件齐全。索引记录涵盖机芯批次与保养历史，是 uu之家稀缺跟踪时间较长的品类之一。</p>
+            <div class="item-meta">
+              <span class="tag">编号藏品</span>
+              <button class="like-btn" data-like aria-pressed="false">♡ 点赞 <span class="num">211</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="craft">
+          <img src="https://images.unsplash.com/photo-1493106819501-66d381c466f1?auto=format&fit=crop&w=700&q=70" alt="窑口烧制的单色釉瓷杯，杯底有窑印，属于稀缺手工瓷器">
+          <div class="item-body">
+            <h3>单色釉柴烧杯</h3>
+            <p>柴窑一窑一果，成品率偏低。uu之家稀缺标注了窑次、成品数量与火痕特征，帮助判断稀缺性的来源。</p>
+            <div class="item-meta">
+              <span class="tag">工艺器物</span>
+              <button class="like-btn" data-like aria-pressed="false">♡ 点赞 <span class="num">173</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="print">
+          <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=700&q=70" alt="书架上的旧版装帧书籍，书脊烫金已轻微磨损，属于稀缺旧版印刷品">
+          <div class="item-body">
+            <h3>初版装帧旧书</h3>
+            <p>初版初印，装帧与后期版本存在差异。uu之家稀缺提供版次比对要点，方便藏家自行核对稀缺旧版书。</p>
+            <div class="item-meta">
+              <span class="tag">限量印刷</span>
+              <button class="like-btn" data-like aria-pressed="false">♡ 点赞 <span class="num">87</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="tool">
+          <img src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=700&q=70" alt="金属制的老式测量卡尺放在深色布面上，属于稀缺测量工具">
+          <div class="item-body">
+            <h3>老式精密卡尺</h3>
+            <p>已停产的机械结构，刻度清晰、无改装。uu之家稀缺记录了常见仿制特征与保存建议，减少误判。</p>
+            <div class="item-meta">
+              <span class="tag">冷门工具</span>
+              <button class="like-btn" data-like aria-pressed="false">♡ 点赞 <span class="num">64</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="numbered">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=70" alt="皮革包袋内侧的金属编号牌，属于限量编号皮革制品">
+          <div class="item-body">
+            <h3>限量编号皮革包</h3>
+            <p>皮料批次限量、内钉编号牌。uu之家稀缺对皮料老化状态给出分级描述，便于长期保存与后续维护。</p>
+            <div class="item-meta">
+              <span class="tag">编号藏品</span>
+              <button class="like-btn" data-like aria-pressed="false">♡ 点赞 <span class="num">139</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="item" data-cat="craft">
+          <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=700&q=70" alt="原木手工椅子的榫卯结构细节，属于小批量制作品">
+          <div class="item-body">
+            <h3>榫卯整木小椅</h3>
+            <p>整木取材，榫卯无钉，年产量极低。uu之家稀缺记录了木材含水率与结构稳定性说明。</p>
+            <div class="item-meta">
+              <span class="tag">工艺器物</span>
+              <button class="like-btn" data-like aria-pressed="false">♡ 点赞 <span class="num">102</span></button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty" id="emptyTip" hidden>没有找到匹配的稀缺条目，请尝试其他关键词，例如“铜”“编号”“限量”。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- METRICS -->
+  <section class="alt" aria-labelledby="metricTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">By the Numbers</span>
+        <h2 id="metricTitle">用数据理解稀缺资源的规模</h2>
+        <p>uu之家稀缺按季度更新公开统计，所有数字来自平台收录口径，用于描述稀缺品类的结构，不构成任何价值承诺。</p>
+      </div>
+      <div class="metrics">
+        <div class="metric"><strong>62%</strong><span>稀缺条目集中于手工与限量印刷</span></div>
+        <div class="metric"><strong>3.4 年</strong><span>单条稀缺的长期跟踪周期</span></div>
+        <div class="metric"><strong>18 类</strong><span>稀缺品类覆盖范围</span></div>
+        <div class="metric"><strong>96%</strong><span>来源信息完整度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" aria-labelledby="insTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Industry Insight</span>
+        <h2 id="insTitle">稀缺资源行业观察</h2>
+        <p>稀缺类目正在从“小众爱好”走向更广泛的品质消费。uu之家稀缺整理了几条持续观察到的变化，涉及生产端、流通端与收藏者心态。</p>
+      </div>
+
+      <div class="article-list">
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=600&q=70" alt="工坊内工匠正在手工处理器物，体现稀缺制品的小批量生产">
+          <div class="article-body">
+            <h3>小批量生产回归：稀缺性的第一层来源</h3>
+            <p>越来越多的独立工坊主动控制产量，把“少”写进生产计划。这种稀缺并非营销概念，而是产能、材料与工艺共同决定的结果。uu之家稀缺注意到，愿意公开当年产量的工坊更容易获得收藏者信任，因为稀缺数量本身变得可核查。</p>
+            <div class="article-foot"><span class="mini">生产端</span><span>2026年11月</span><span>阅读约 4 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=600&q=70" alt="桌面上的记录本与钢笔，象征稀缺资源流通中的台账与来源记录">
+          <div class="article-body">
+            <h3>流通台账透明化：稀缺好物的信任基础</h3>
+            <p>稀缺品在二级流通时，来源与状态记录往往决定信任成本。uu之家稀缺在实践中发现，带有完整保存记录、原始附件与编号对照表的条目，沟通效率明显更高，也更少出现反复问询。信息公开本身就是稀缺价值的一部分。</p>
+            <div class="article-foot"><span class="mini">流通端</span><span>2026年10月</span><span>阅读约 5 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=600&q=70" alt="收藏者在自然光下翻看笔记与收藏记录，反映理性的稀缺收藏心态">
+          <div class="article-body">
+            <h3>收藏者心态变化：从追涨到看长期保存</h3>
+            <p>过去稀缺品常与短期波动绑定，如今更多收藏者关心的是十年之后物品的状态。uu之家稀缺的年度盘点显示，保存条件与环境记录被问到的频率持续上升，说明市场正在从情绪驱动转向知识驱动。</p>
+            <div class="article-foot"><span class="mini">收藏心态</span><span>2026年9月</span><span>阅读约 4 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="article">
+          <img src="https://images.unsplash.com/photo-1516396744156-3d5f0e1b4e8c?auto=format&fit=crop&w=600&q=70" alt="陈列架上的旧物与标签，呈现冷门稀缺品类的重新被看见">
+          <div class="article-body">
+            <h3>冷门品类被重新看见</h3>
+            <p>工具、旧版印刷、非知名作者的早期作品，这些过去被视为冷门的品类正在获得新的关注。它们的稀缺性不依赖知名度，而依赖存世量与使用痕迹。uu之家稀缺建议初次接触的读者，从自己真正了解的品类入手，更容易建立判断力。</p>
+            <div class="article-foot"><span class="mini">品类观察</span><span>2026年8月</span><span>阅读约 5 分钟</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="alt" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Collection Guide</span>
+        <h2 id="guideTitle">稀缺好物收藏指南</h2>
+        <p>收藏不是把东西堆起来，而是把信息、环境与时间安排妥当。以下四个步骤来自 uu之家稀缺编辑部的长期实践，适合第一次接触稀缺资源的读者。</p>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <div class="ico" aria-hidden="true">1</div>
+          <h3>确认稀缺性的来源</h3>
+          <p>先问清楚“为什么少”：是限量生产、工艺难度、材料稀缺，还是已停产？uu之家稀缺建议把答案写成一句话，如果说不清楚，说明信息还不完整，不妨再等等。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">2</div>
+          <h3>核对编号与来源记录</h3>
+          <p>编号、批号、作者印记、附件清单是最基础的核对项。把它们与实物逐项比对，记录差异。过程的严谨程度，往往决定了这件稀缺物未来能否被清晰讲述。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">3</div>
+          <h3>规划保存环境</h3>
+          <p>湿度、光照与温差的稳定比任何保养品都重要。木质与纸质保持干燥通风，金属与皮革避免长期潮闷。uu之家稀缺建议用简单的记录表追踪环境变化。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">4</div>
+          <h3>建立长期档案</h3>
+          <p>为每件稀缺物建立一份档案，包含照片、来源、状态分级与保养记录。时间越久，档案的价值越明显，它让一件物品的稀缺性变成可被阅读的故事。</p>
+        </article>
+      </div>
+
+      <div class="subscribe" style="margin-top:2rem">
+        <div>
+          <h2>订阅 uu之家稀缺 月度简报</h2>
+          <p>每月一封，包含当月的稀缺条目更新、行业观察摘要与收藏保存提示。不频繁打扰，可随时取消。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入您的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于 uu之家稀缺 的常见问题</h2>
+        <p>以下问题来自读者与收藏者最常提出的疑问，答案由 uu之家稀缺 编辑部整理。</p>
+      </div>
+
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">uu之家稀缺 的收录标准是什么？</button>
+          <div class="faq-a"><div>我们要求条目至少满足两项：数量可核查、来源可追溯、工艺有明确记录、保存状态可分级。只要有一项明显缺失，条目会先进入观察池，而不是进入甄选清单。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">稀缺资源一定意味着价格高吗？</button>
+          <div class="faq-a"><div>并非如此。稀缺描述的是数量与获取难度，不等于价格判断。很多冷门工具与旧版印刷在价格上并不昂贵，但存世量确实有限。uu之家稀缺只陈述可核实的事实，不做价格预测。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">初次接触稀缺收藏应该从哪开始？</button>
+          <div class="faq-a"><div>建议从自己熟悉的品类入手，比如日常使用频率高的工具或喜欢的工艺门类。熟悉意味着你能察觉异常，判断力才建立得起来。可参考上面的收藏指南四步。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何提交自己发现的稀缺条目？</button>
+          <div class="faq-a"><div>点击页面中的“投稿入口”，填写条目名称、来源说明与联系方式即可。编辑部会在三个工作日内完成初步核对，并通过邮件反馈是否需要补充材料。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">稀缺品的保存需要专业设备吗？</button>
+          <div class="faq-a"><div>多数情况下不需要。稳定的温湿度、避免直射光、定期检查就足以应对日常需求。只有对湿度格外敏感的纸质与皮革类，才建议配置简单的湿度计与防潮收纳。</div></div>
+        </div>
+      </div>
+
+      <div style="margin-top:1.6rem;display:flex;gap:.8rem;flex-wrap:wrap">
+        <button class="btn btn-primary" id="openSubmit">投稿入口</button>
+        <button class="btn btn-ghost" style="background:#eaf1fd;color:var(--brand);border-color:#c9dbf8" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>uu之家稀缺</h4>
+        <p style="font-size:.9rem;max-width:34ch">专注稀缺好物整合与甄选，以可核查的信息、清晰的判断依据与长期陪伴，服务每一位认真对待收藏的人。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#why">平台优势</a></li>
+          <li><a href="#collection">稀缺甄选</a></li>
+          <li><a href="#insight">行业观察</a></li>
+          <li><a href="#guide">收藏指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>稀缺品类</h4>
+        <ul>
+          <li><a href="#collection">工艺器物</a></li>
+          <li><a href="#collection">限量印刷</a></li>
+          <li><a href="#collection">冷门工具</a></li>
+          <li><a href="#collection">编号藏品</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与更新</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#guide">订阅月度简报</a></li>
+          <li><a href="#faq">投稿入口</a></li>
+          <li>更新于 2026年12月3日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 uu之家稀缺 · 稀缺资源整合与收藏指南</span>
+      <span>本页内容仅用于信息整理的示例展示</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>发现值得记录的稀缺条目？填写下方信息，uu之家稀缺 编辑部会在三个工作日内回复。</p>
+    <form id="submitForm">
+      <input type="text" id="subName" placeholder="稀缺条目名称" aria-label="稀缺条目名称" required>
+      <textarea id="subDesc" rows="3" placeholder="来源说明与稀缺性描述" aria-label="来源说明"></textarea>
+      <input type="email" id="subContact" placeholder="您的邮箱，便于回复" aria-label="联系邮箱">
+      <div class="modal-actions">
+        <button type="button" class="btn-sm" id="closeSubmit">取消</button>
+        <button type="submit" class="btn-sm btn-fill">提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var $ = function(s,ctx){return (ctx||document).querySelector(s);};
+  var $$ = function(s,ctx){return Array.prototype.slice.call((ctx||document).querySelectorAll(s));};
+
+  /* Toast */
+  var toast = $("#toast"), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* 移动导航折叠 */
+  var navToggle = $("#navToggle"), mainNav = $("#mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  $$("nav.main-nav a").forEach(function(a){
+    a.addEventListener("click", function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove("open");
+        navToggle.setAttribute("aria-expanded","false");
+      }
+      $$("nav.main-nav a").forEach(function(x){x.classList.remove("active");});
+      a.classList.add("active");
+    });
+  });
+
+  /* 品类筛选 */
+  var currentFilter = "all";
+  var chips = $$("#filters .chip");
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){c.classList.remove("active");});
+      chip.classList.add("active");
+      currentFilter = chip.getAttribute("data-filter");
+      applyFilter();
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = $("#searchInput");
+  searchInput.addEventListener("input", applyFilter);
+
+  var items = $$("#itemGrid .item");
+  var emptyTip = $("#emptyTip");
+
+  function applyFilter(){
+    var q = (searchInput.value || "").trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(item){
+      var cat = item.getAttribute("data-cat");
+      var text = item.textContent.toLowerCase();
+      var okCat = (currentFilter === "all") || (cat === currentFilter);
+      var okText = (q === "") || (text.indexOf(q) !== -1);
+      var show = okCat && okText;
+      item.style.display = show ? "" : "none";
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible !== 0;
+  }
+
+  /* 点赞 */
+  $$("[data-like]").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var numEl = btn.querySelector(".num");
+      var n = parseInt(numEl.textContent,10) || 0;
+      var liked = btn.classList.toggle("liked");
+      if(liked){
+        numEl.textContent = n + 1;
+        btn.setAttribute("aria-pressed","true");
+        btn.childNodes[0].textContent = "♥ 已赞 ";
+      }else{
+        numEl.textContent = Math.max(n - 1, 0);
+        btn.setAttribute("aria-pressed","false");
+        btn.childNodes[0].textContent = "♡ 点赞 ";
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  $$(".faq-item .faq-q").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var item = btn.closest(".faq-item");
+      var open = item.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  /* 订阅 */
+  var subForm = $("#subForm"), subEmail = $("#subEmail");
+  subForm.addEventListener("submit", function(e){
+    e.preventDefault();
+    var v = (subEmail.value || "").trim();
+    if(!v || v.indexOf("@") === -1 || v.indexOf(".") === -1){
+      showToast("请输入有效的邮箱地址");
+      subEmail.focus();
+      return;
+    }
+    showToast("订阅成功，简报将发送至 " + v);
+    subEmail.value = "";
+  });
+
+  /* 复制链接 */
+  $("#copyLink").addEventListener("click", function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast("页面链接已复制");
+      }).catch(function(){
+        showToast("复制失败，请手动复制地址栏链接");
+      });
+    }else{
+      var ta = document.createElement("textarea");
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand("copy"); showToast("页面链接已复制"); }
+      catch(err){ showToast("复制失败，请手动复制地址栏链接"); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modal = $("#submitModal");
+  function openModal(){
+    modal.classList.add("open");
+    var first = $("#subName");
+    if(first) first.focus();
+  }
+  function closeModal(){ modal.classList.remove("open"); }
+  $("#openSubmit").addEventListener("click", openModal);
+  $("#closeSubmit").addEventListener("click", closeModal);
+  modal.addEventListener("click", function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape") closeModal();
+  });
+  $("#submitForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    var name = ($("#subName").value || "").trim();
+    if(!name){ showToast("请填写稀缺条目名称"); return; }
+    closeModal();
+    showToast("投稿已收到，感谢您的反馈");
+    e.target.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = $("#toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 420){ toTop.classList.add("show"); }
+    else { toTop.classList.remove("show"); }
+  });
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* 导航高亮跟随滚动 */
+  var sections = $$("main section[id]");
+  var navLinks = $$("nav.main-nav a");
+  function syncNav(){
+    var pos = window.scrollY + 120;
+    var currentId = "top";
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) currentId = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle("active", a.getAttribute("href") === "#" + currentId);
+    });
+  }
+  window.addEventListener("scroll", syncNav, {passive:true});
+  syncNav();
+})();
+</script>
+</body>
+            </html>
